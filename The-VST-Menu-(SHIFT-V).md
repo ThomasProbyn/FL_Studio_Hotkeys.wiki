@@ -1,1 +1,1 @@
-The VST menu is a bigger list than the personal menu, but should still only contain a few plugins. It is simple to add plugins to the menu. Just scroll down to the: `Menu, VST, Add, 3xOsc, xOSC` and follow the instructions from the Personal menu page
+The VST menu is a bigger list than the personal menu, but should still only contain a few plugins. It is simple to add plugins to the menu. Just scroll down to the: `+V::` and follow the instructions from the Personal menu page
