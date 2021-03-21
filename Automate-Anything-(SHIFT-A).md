@@ -1,0 +1,1 @@
+By moving a parameter and pressing `SHIFT + A`, you can create an automation clip for literally anything. This shortcut ONLY works in fullscreen mode (ALT + ENTER)
