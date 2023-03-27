@@ -1,1 +1,1 @@
-By pressing SHIFT + N, a new project will be created, replacing the old one. This feature ONLY works in fullscreen mode (ALT+ENTER)
+By pressing `SHIFT + N`, a new project will be created, replacing the old one. This feature ONLY works in fullscreen mode press (ALT+ENTER) to enable this.
